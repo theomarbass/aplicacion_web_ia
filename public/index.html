@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeMentor IA — Asistente de Programación</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">&lt;/&gt;</span>
+        <div>
+          <h1>CodeMentor IA</h1>
+          <p class="subtitle">Asistente de programación con Google Gemini API</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <label class="search-toggle" title="Requiere plan de pago en Gemini API">
+          <input type="checkbox" id="web-search-toggle" />
+          <span class="toggle-track" aria-hidden="true"></span>
+          <span class="toggle-label">Acceso a internet</span>
+        </label>
+        <button type="button" id="clear-chat-btn" class="btn-secondary">
+          Nueva conversación
+        </button>
+      </div>
+    </header>
+
+    <main class="chat-container">
+      <section id="welcome-panel" class="welcome-panel">
+        <h2>Resuelve dudas de código, algoritmos y frameworks</h2>
+        <p>
+          Pregunta sobre JavaScript, Python, SQL, arquitectura, errores o buenas prácticas.
+          Si cuentas con plan de pago en Gemini API, puedes activar el acceso a internet.
+        </p>
+        <div class="prompt-chips" id="prompt-chips">
+          <button type="button" class="chip" data-prompt="Explícame cómo funciona async/await en JavaScript con un ejemplo práctico y manejo de errores.">
+            async/await en JavaScript
+          </button>
+          <button type="button" class="chip" data-prompt="¿Cuál es la diferencia entre una API REST y GraphQL? Dame un ejemplo de cuándo usar cada una.">
+            REST vs GraphQL
+          </button>
+          <button type="button" class="chip" data-prompt="¿Cuáles son las novedades más recientes de Node.js LTS según la documentación oficial?">
+            Novedades recientes de Node.js
+          </button>
+          <button type="button" class="chip" data-prompt="Explícame qué es la recursividad en Python con un ejemplo paso a paso y su complejidad.">
+            Recursividad en Python
+          </button>
+        </div>
+      </section>
+
+      <div id="messages" class="messages" aria-live="polite"></div>
+    </main>
+
+    <footer class="composer-wrapper">
+      <div id="error-banner" class="error-banner" role="alert" hidden></div>
+      <form id="chat-form" class="composer">
+        <label for="message-input" class="sr-only">Escribe tu pregunta de programación</label>
+        <textarea
+          id="message-input"
+          rows="1"
+          placeholder="Escribe tu duda de programación o pega un fragmento de código..."
+          maxlength="8000"
+          required
+        ></textarea>
+        <button type="submit" id="send-btn" class="btn-primary">
+          Enviar
+        </button>
+      </form>
+      <p class="footer-note">
+        Desplegado en arquitectura estática + Serverless Function (<code>/api/chat</code>) lista para Vercel.
+      </p>
+    </footer>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
