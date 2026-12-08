@@ -93,3 +93,7 @@ aplicacion_web_ia/
 - **SDK oficial para JavaScript/Node (`@google/genai`):** [https://www.npmjs.com/package/@google/genai](https://www.npmjs.com/package/@google/genai)
 - **Documentación oficial de Vercel (Deployments y Functions):** [https://vercel.com/docs](https://vercel.com/docs)
 - **Documentación oficial de Visual Studio Code:** [https://code.visualstudio.com/docs](https://code.visualstudio.com/docs)
+
+## Link del despliegue
+
+https://aplicacion-web-ia.vercel.app/
